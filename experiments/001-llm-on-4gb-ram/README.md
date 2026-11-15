@@ -4,6 +4,13 @@
 
 **Why it matters:** "AI features" for small products die on hosting costs. If a 3B-class model on a $5 VPS can draft product descriptions, summarize, and classify, a whole class of tiny products becomes viable.
 
+## The four answers
+
+- **Problem:** AI features for tiny products die on hosting costs. Before building anything on a cheap 4 GB VPS, I need to know which models genuinely fit and serve there.
+- **What I built:** `bench.py` — a stdlib-only benchmark that loads each model in Ollama, streams a fixed generation with a live token ticker, measures the model's resident footprint and system RAM, and prints a FITS / OVER verdict against the 4 GB budget, saving every run's table to `results/`.
+- **One technical decision, and why:** The model's resident footprint *is* the 4 GB test, measured via Ollama's `/api/ps` plus a RAM watcher — not capping the host machine. The footprint is the number that decides whether the model can live beside a web service on that VPS, whatever the test machine has.
+- **Result / learned:** First run 2026-11-15: the 3B models ran well. The full measured table below gets filled from the bench v2 run — real numbers only, no expectations dressed up as results.
+
 ## Method
 
 - Runtime: [Ollama](https://ollama.com) (llama.cpp under the hood)

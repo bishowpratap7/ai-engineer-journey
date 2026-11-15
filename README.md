@@ -10,6 +10,13 @@ This repo is the trail: every entry is something I actually ran, built, or broke
 - It proves the work — anyone can claim "learning AI"; this repo shows the commits.
 - It compounds — each experiment becomes a blog post, a demo, or a brick in a real product.
 
+## This repo, in four answers
+
+- **What problem it solves:** "Learning AI" is an uncheckable claim, and platform engineers moving into AI roles have no assessable proof. This repo is the proof trail — every entry is something I ran, built, or broke, with the numbers attached.
+- **What I personally built:** The experiment system itself: the write-ups, the session-note workflow, and the tooling — including `bench.py` (v2: live terminal log, RAM footprint vs a budget, per-model verdict, results saved for the write-ups) in Experiment 001.
+- **One technical decision, and why:** Artifacts over essays. No entry counts unless it ships something runnable with measured results, because an assessor can re-run a script but can't verify a summary of someone else's tutorial.
+- **A result / what I learned:** First experiment ran 2026-11-15 — 3B-class models run well inside a 4 GB RAM budget on an ordinary laptop CPU. The honest lesson came right after: "it felt fast" is not evidence, so the bench script got a v2 that measures and saves the numbers before I write a single conclusion.
+
 ## The roadmap
 
 | Phase | Focus | Artifact |
