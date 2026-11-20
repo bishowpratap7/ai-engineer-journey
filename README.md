@@ -15,7 +15,7 @@ This repo is the trail: every entry is something I actually ran, built, or broke
 - **What problem it solves:** "Learning AI" is an uncheckable claim, and platform engineers moving into AI roles have no assessable proof. This repo is the proof trail — every entry is something I ran, built, or broke, with the numbers attached.
 - **What I personally built:** The experiment system itself: the write-ups, the session-note workflow, and the tooling — including `bench.py` (v2: live terminal log, RAM footprint vs a budget, per-model verdict, results saved for the write-ups) in Experiment 001.
 - **One technical decision, and why:** Artifacts over essays. No entry counts unless it ships something runnable with measured results, because an assessor can re-run a script but can't verify a summary of someone else's tutorial.
-- **A result / what I learned:** First experiment ran 2026-11-15 — 3B-class models run well inside a 4 GB RAM budget on an ordinary laptop CPU. The honest lesson came right after: "it felt fast" is not evidence, so the bench script got a v2 that measures and saves the numbers before I write a single conclusion.
+- **A result / what I learned:** Experiment 001 measured run, 2026-11-19 — both 3B models fit a 4 GB RAM budget with headroom on an ordinary laptop CPU: qwen2.5:3b at 12.1 tok/s in 2.02 GB, llama3.2:3b at 11.2 tok/s in 2.39 GB (full table and the terminal screenshot in the experiment folder). The honest lesson from the first run on 2026-11-15 stands: "it felt fast" is not evidence, so the bench script got a v2 that measures and saves the numbers before I write a single conclusion.
 
 ## The roadmap
 
@@ -39,7 +39,7 @@ This repo is the trail: every entry is something I actually ran, built, or broke
 
 ## Experiments
 
-- [001 — What AI can run in 4 GB of RAM?](experiments/001-llm-on-4gb-ram/) — local LLM benchmarks on small hardware (in progress)
+- [001 — What AI can run in 4 GB of RAM?](experiments/001-llm-on-4gb-ram/) — local LLM benchmarks on small hardware (3B results measured 2026-11-19, screenshot in the folder; 7B test and walkthrough video still to come)
 
 ## About me
 
