@@ -39,7 +39,7 @@ This repo is the trail: every entry is something I actually ran, built, or broke
 
 ## Experiments
 
-- [001 — What AI can run in 4 GB of RAM?](experiments/001-llm-on-4gb-ram/) — local LLM benchmarks on small hardware (3B results measured 2026-11-19, screenshot in the folder; 7B test and walkthrough video still to come)
+- [001 — What AI can run in 4 GB of RAM?](experiments/001-llm-on-4gb-ram/) — local LLM benchmarks on small hardware (3B results measured 2026-11-19, screenshot in the folder; walkthrough video live on YouTube; 7B test still to come)
 
 ## About me
 

@@ -38,7 +38,7 @@ Measured 2026-11-19 with bench.py v2 on Rabison (run saved on the machine as `re
 
 *Screenshot: the full bench.py v2 terminal run, 2026-11-19, including the skipped 7B attempt (`qwen2.5:7b is not pulled`).*
 
-**Video:** walkthrough video coming this week — YouTube link to be added here by Bishow.
+**Video:** [Can You Run AI in Just 4GB of RAM? I Benchmarked It So You Don't Struggle To Find The Answers.](https://youtu.be/4vcGut_EBBg) — the walkthrough of this experiment, recorded 2026-11-28.
 
 ## Early expectations (to be tested)
 
