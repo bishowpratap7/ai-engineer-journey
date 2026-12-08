@@ -9,7 +9,7 @@
 - **Problem:** AI features for tiny products die on hosting costs. Before building anything on a cheap 4 GB VPS, I need to know which models genuinely fit and serve there.
 - **What I built:** `bench.py` — a stdlib-only benchmark that loads each model in Ollama, streams a fixed generation with a live token ticker, measures the model's resident footprint and system RAM, and prints a FITS / OVER verdict against the 4 GB budget, saving every run's table to `results/`.
 - **One technical decision, and why:** The model's resident footprint *is* the 4 GB test, measured via Ollama's `/api/ps` plus a RAM watcher — not capping the host machine. The footprint is the number that decides whether the model can live beside a web service on that VPS, whatever the test machine has.
-- **Result / learned:** Measured run 2026-11-19 (bench.py v2, screenshot in Results below): both 3B models FITS the 4 GB budget with headroom — qwen2.5:3b at 12.1 tok/s in 2.02 GB, llama3.2:3b at 11.2 tok/s in 2.39 GB. Qwen wins: faster and lighter. The 7B test is still open — the model was not pulled yet on the test machine, so no 7B verdict is claimed.
+- **Result / learned:** Measured run 2026-11-19 (bench.py v2, screenshot in Results below): both 3B models FITS the 4 GB budget with headroom — qwen2.5:3b at 12.1 tok/s in 2.02 GB, llama3.2:3b at 11.2 tok/s in 2.39 GB. Qwen wins: faster and lighter. The 7B test was closed with Experiment 001 on Nov 30 — the model was never pulled, so no 7B verdict is claimed.
 
 ## Method
 

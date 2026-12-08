@@ -31,7 +31,7 @@ This repo is the trail: every entry is something I actually ran, built, or broke
 
 | Week | Focus | Status |
 |---|---|---|
-| 1 | Python + LLM fundamentals, first local model | 🟡 In progress |
+| 1 | Python + LLM fundamentals, first local model | ✅ Complete — Experiment 001 measured and published (Nov 19–29) |
 | 2–3 | StackTrace AI build | ⬜ Planned |
 | 4 | vLLM on Kubernetes | ⬜ Planned |
 | 5 | AWS ML Engineer cert | ⬜ Planned |
@@ -39,7 +39,7 @@ This repo is the trail: every entry is something I actually ran, built, or broke
 
 ## Experiments
 
-- [001 — What AI can run in 4 GB of RAM?](experiments/001-llm-on-4gb-ram/) — local LLM benchmarks on small hardware (3B results measured 2026-11-19, screenshot in the folder; walkthrough video live on YouTube; 7B test still to come)
+- [001 — What AI can run in 4 GB of RAM?](experiments/001-llm-on-4gb-ram/) — local LLM benchmarks on small hardware (3B results measured 2026-11-19, screenshot in the folder; walkthrough video live on YouTube; closed Nov 30 — 7B not run)
 
 ## Experiment roadmap — the GPU stack series (002–006)
 
